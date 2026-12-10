@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <title>پرونده ۰۰۱ | مظنون</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">م</span><span>واحد رسیدگی به پرونده‌ها</span></div>
+    <div class="secure"><i></i> اتصال امن برقرار است</div>
+  </header>
+
+  <main class="app">
+    <div class="eyebrow"><span class="pulse"></span> سامانه داخلی تحقیقات <b> / </b> سطح دسترسی محدود</div>
+
+    <section class="screen active" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="stamp">محرمانه <span>●</span> طبقه‌بندی‌شده</div>
+          <p class="overline">پرونده شماره ۰۰۱</p>
+          <h1>پرونده‌ی<br><em>مظنون</em></h1>
+          <p class="lead">یک فرد به‌شدت مشکوک شناسایی شده است. شواهد اولیه برای آغاز بازجویی کافی به نظر می‌رسند.</p>
+          <div class="case-meta">
+            <div><small>وضعیت پرونده</small><strong class="red">تحت بررسی</strong></div>
+            <div><small>سطح تهدید</small><strong>۸۷٪ — بالا</strong></div>
+          </div>
+          <button class="btn btn-primary" data-go="profile">ورود به پرونده <span>←</span></button>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="photo-frame">
+            <img src="assets/suspect.jpg" alt="تصویر مظنون">
+            <div class="photo-tag">مدرک تصویری شماره ۰۰۱</div>
+          </div>
+          <div class="photo-note">SUBJECT UNDER INVESTIGATION</div>
+        </div>
+      </div>
+      <div class="bottom-note"><span>CASE FILE: 001</span><span>هرگونه انکار بی‌فایده است.</span></div>
+    </section>
+
+    <section class="screen" id="profile">
+      <div class="section-head">
+        <p class="overline">پرونده ۰۰۱ / مشخصات فرد</p>
+        <h2>مظنون شناسایی شد<span class="red">.</span></h2>
+        <p>هویت هنوز محرمانه است؛ اما شواهد علیه او کاملاً جدی‌اند.</p>
+      </div>
+      <div class="profile-layout">
+        <div class="profile-photo card">
+          <img src="assets/suspect.jpg" alt="تصویر مظنون">
+          <span class="photo-tag">تصویر مدرک شماره ۰۰۱</span>
+        </div>
+        <div class="card profile-details">
+          <div class="detail-top"><span class="tiny-label">SUBJECT PROFILE // 001</span><span class="status">● تحت نظر</span></div>
+          <h3>ددی میرزایی سرد و خشن</h3>
+          <p class="muted">نام مستعار:میرزایی</p>
+          <div class="rule"></div>
+          <div class="detail-row"><span>میزان تهدیدد</span><strong class="red">۸۷٪ | بالا</strong></div>
+          <div class="detail-row"><span>وضعیت پرونده</span><strong>در حال بررسی</strong></div>
+          <div class="detail-row stacked"><span>اتهام ثبت‌شده</span><strong>بازی با احساسات دخترا و کصکش بودن</strong></div>
+          <div class="detail-row stacked"><span>مدرک</span><strong>تصویر متهم به پرونده پیوست شده است</strong></div>
+          <button class="btn btn-primary full" data-go="interrogation">رفتن به اتاق بازجویی <span>←</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="interrogation">
+      <div class="section-head">
+        <p class="overline">اتاق شماره ۰۴ / ضبط در حال انجام</p>
+        <h2>وقت بازجویی<span class="red">.</span></h2>
+        <p>به مظنون فقط یک فرصت داده شده تا حقیقت را بگوید.</p>
+      </div>
+      <div class="interrogation card">
+        <div class="recording"><i></i> ضبط صدا و تصویر فعال است</div>
+        <div class="question-number">پرسش شماره ۰۰۱</div>
+        <h3>آیا قبول می‌کنی که<br><span>کصکشی؟</span></h3>
+        <p class="hint">لطفاً پاسخ خود را با دقت انتخاب کنید.</p>
+        <div class="error-message" id="error" role="status"></div>
+        <div class="answer-actions">
+          <button class="btn btn-primary answer" id="yes">آره ✓</button>
+          <button class="btn btn-secondary answer" id="no">نه ✕</button>
+        </div>
+        <div class="warning">⚠ انکار کردن باعث بسته شدن این پرونده نخواهد شد.</div>
+      </div>
+    </section>
+
+    <section class="screen" id="verdict">
+      <div class="section-head">
+        <p class="overline">واحد قضایی / پرونده ۰۰۱</p>
+        <h2>اعتراف ثبت شد<span class="red">!</span></h2>
+        <p>دادگاه شواهد را بررسی کرده است. اکنون باید مجازات را انتخاب کنی.</p>
+      </div>
+      <h3 class="choose-title">حکم نهایی را انتخاب کن:</h3>
+      <div class="penalty-list">
+        <article class="card penalty">
+          <div class="penalty-number">مجازات ۰۱</div>
+          <h3>۲۴ ساعت وقت گذروندن با ایمان‌زاده</h3>
+          <p class="penalty-tag">خطر تجاوز و گازگرفتگی</p>
+          
+          <button class="btn btn-primary full choose-penalty" data-penalty="۲۴ ساعت وقت گذروندن با ایمان‌زاده">انتخاب این مجازات <span>←</span></button>
+        </article>
+        <article class="card penalty">
+          <div class="penalty-number">مجازات ۰۲</div>
+          <h3>خرید آیفون ۱۸ آجری برای شاکی پرونده</h3>
+          <p class="penalty-tag">پرداخت خسارت / نسخه آجری</p>
+          <p class="muted">بدون امکان مرجوع کردن؛ بدون مذاکره.</p>
+          <button class="btn btn-primary full choose-penalty" data-penalty="خرید آیفون ۱۸ آجری برای شاکی پرونده">انتخاب این مجازات <span>←</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="section-head">
+        <p class="overline">حکم رسمی دادگاه / ابلاغ نهایی</p>
+        <h2>پرونده مختومه شد<span class="red">.</span></h2>
+        <p>این تصمیم قطعی است و امکان اعتراض وجود ندارد.</p>
+      </div>
+      <div class="receipt card">
+        <div class="receipt-icon">✦</div>
+        <p class="overline">رسید رسمی مجازات</p>
+        <h3>حکم نهایی دادگاه</h3>
+        <div class="rule"></div>
+        <div class="detail-row"><span>شماره پرونده</span><strong>۰۰۱</strong></div>
+        <div class="detail-row"><span>نام متهم</span><strong>نامشخص</strong></div>
+        <div class="detail-row"><span>میزان تهدید</span><strong class="red">۸۷٪ | بالا</strong></div>
+        <div class="detail-row"><span>رأی دادگاه</span><strong>مجرم شناخته شد</strong></div>
+        <div class="rule"></div>
+        <p class="muted centered">مجازات نهایی</p>
+        <h3 class="final-penalty" id="finalPenalty"></h3>
+        <div class="final-seal">دیییییییییییییییععععوووووععنهههه</div>
+        <button class="btn btn-secondary full" id="restart">بازگشایی پرونده ↻</button>
+      </div>
+    </section>
+
+    <footer class="footer"><span>THE SUSPECT // 001</span><span>سامانه محرمانه رسیدگی به پرونده‌ها</span></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
